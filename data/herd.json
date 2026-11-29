@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-29T02:33:17.744Z",
-  "total": 78,
+  "updatedAt": "2026-11-29T19:06:26.375Z",
+  "total": 79,
   "tiers": {
     "calf": 57,
-    "bull": 12,
+    "bull": 13,
     "stampede": 9,
     "alpha": 0
   },
@@ -13,16 +13,16 @@
       41753374779861
     ],
     [
+      "2YjjyKyokLGsW6eR1Vu7T47sPbTrHysQ7yp4QFabVA7x",
+      36365640984043
+    ],
+    [
       "BkCA8KxkXM5Ziz8Dne2KnQgkQnjLqaqthMYmXSHdmHcM",
       35709120647832
     ],
     [
       "GGAc5GsqYbdBGkEQyxfWQLRmYgkG2qUH2WgTRNrgiTHm",
       30847404630542
-    ],
-    [
-      "2YjjyKyokLGsW6eR1Vu7T47sPbTrHysQ7yp4QFabVA7x",
-      18700905846807
     ],
     [
       "3hvSYRdnPNvAPFKKTkBpc2exAgJo72urjJMVxY55FUHv",
@@ -67,6 +67,10 @@
     [
       "2ACcABQG2KN82UmgcAbRDfu63rxGEn8jbLNBrRFPeAwL",
       3897904511695
+    ],
+    [
+      "9nMoe69CERwcnFQygZ3iTeFGpCedBnM4tFXigWMyoQJd",
+      3309301803321
     ],
     [
       "93NNxT2VPRnuoMaizSsMQAXA3RgiAeZLxGCjkctSgb4Z",
