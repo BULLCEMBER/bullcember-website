@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-28T21:24:17.902Z",
+  "updatedAt": "2026-11-29T02:33:17.744Z",
   "total": 78,
   "tiers": {
-    "calf": 58,
-    "bull": 11,
+    "calf": 57,
+    "bull": 12,
     "stampede": 9,
     "alpha": 0
   },
@@ -83,6 +83,10 @@
     [
       "7GPhFTQNKNca88QBUkGrAeE1cgz76rAruVHF47dthhkZ",
       1089758818976
+    ],
+    [
+      "CFxEwZ9vmHhk1Zt5R1wsAwC9C7qm1x7AtEwLS9zY3LNz",
+      1002556864215
     ],
     [
       "GV6UUmNxz2RpKxmNAPadYKb7uQpszwqQAu3qLJxVdC52",
@@ -211,10 +215,6 @@
     [
       "Cg62LzDzUwvvo9hvwoLYrashc8BjMso84VtxFa2ZpRx1",
       18956973458
-    ],
-    [
-      "CFxEwZ9vmHhk1Zt5R1wsAwC9C7qm1x7AtEwLS9zY3LNz",
-      10000034974
     ],
     [
       "AQGzCZfh8Kyd1dZKuVbH7uvWokdkASxQmeULza4oP82i",
