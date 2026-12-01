@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-30T09:54:40.859Z",
+  "updatedAt": "2026-12-01T11:54:30.615Z",
   "buys": [
+    {
+      "sig": "2QzNBrZr4HPMNR2RHA2hikWhHLYPKSXqRwzVeuSHgbFx2VisnzBxaQUA4UzJ5nqdSnXZkhoSHjV4NwQTN7L974rt",
+      "buyer": "9nMoe69CERwcnFQygZ3iTeFGpCedBnM4tFXigWMyoQJd",
+      "tokens": 3252495.804883,
+      "ts": 1796118220
+    },
+    {
+      "sig": "3GQqFdPviVDFYjSrNAYjY26DfBcczoBjoSY44XpvNhLeEcT57jGrEDYH4UuHoawKqcntSnQMohbCKmp1VVVQEiQL",
+      "buyer": "ESgTVNPhc9xv6Qu4BoH8jivQh86SEMrX52fMvtz5E84U",
+      "tokens": 38393484.072932,
+      "ts": 1796117735
+    },
+    {
+      "sig": "27Rc3xsUtUArksY6Bhv59qs6s2NPg7hqhw4BcGaG4JfqjhiDkj7mhcHauoeGToZGAHSu4Yb4xJSG7YF9LUovxYfd",
+      "buyer": "haqq6qnVBCZt97amh9VUFZRFCkD6NJxoYifacCuqqqq",
+      "tokens": 8947452.015669,
+      "ts": 1796092284
+    },
+    {
+      "sig": "3qP56HYTYZjP1iFeXWmPbmQwtVqCnaXRZ7J8SFa48WEYPGorkbPEw4cjg2cfFgy2e9niLSbnJkrdpkydziHH5Upw",
+      "buyer": "2weE99MiBmsCjT3r19UMGqDcQKQziDnypmxHyh8d1MwM",
+      "tokens": 15740928.315472,
+      "ts": 1796092284
+    },
     {
       "sig": "o9P8hBZJs4N49BwHpig7tfWv3YsSHzm9HyoTb2pio7w7CX2RZteiDeH9cuwx5dQKSiLnxRkVDMXtSvRLahQ2y8u",
       "buyer": "AfxiTH8A4XaNWs4pnRsh1KybRzUhcyWbnt1fChzuJDhH",
@@ -48,30 +72,6 @@
       "buyer": "2Be9ruc6TzBYvw7eBSdfuCvN6Enasez9HcK2ry4iAo5W",
       "tokens": 17101371.239601,
       "ts": 1795892484
-    },
-    {
-      "sig": "2PQNhd12qxhTmm31xgMhGZgYEZS2vQKg8tU2rXofyPZxHgdT7SU2TbJ1Z5oxD4BR9WTutCLJ3Soz2ZJ63miaR1Rh",
-      "buyer": "imsDSUMwJF9qrBfkZ6L7CB5oKrbuhbyT3zr1xs7ftX1",
-      "tokens": 17730854.864009,
-      "ts": 1795891666
-    },
-    {
-      "sig": "tJEDvWKLgFH7NDgmwgLb4u2PwNtYyieQsH3Dwazun4rVd7rv4t9bBEksmnNEm6mpWvLwsoTLgELg3vbspxx28ZJ",
-      "buyer": "2YjjyKyokLGsW6eR1Vu7T47sPbTrHysQ7yp4QFabVA7x",
-      "tokens": 18700905.846807,
-      "ts": 1795891320
-    },
-    {
-      "sig": "DaqgPPCRxsZDXq3TzHHtJGL4eGVD3AoSBM1WDmJH1btbrEqPxxUWUVeQusC4E2x3ZQG76roM3Bg9oceQrJ2uKzC",
-      "buyer": "2YjjyKyokLGsW6eR1Vu7T47sPbTrHysQ7yp4QFabVA7x",
-      "tokens": 18457747.244409,
-      "ts": 1795825396
-    },
-    {
-      "sig": "4cjBFFAoYwpXMn6hHngYTDAZXfYykgWsrFJFXz8bUQpjcxBeodEXmDSZzx3mStMYZDBR2ngbKSZfcS46bN7ygsBk",
-      "buyer": "9b8w5RiHimDvYKiz7esM4wMDwAgjkQYH6qgupB6Bgdcs",
-      "tokens": 25913.274268,
-      "ts": 1795761672
     }
   ]
 }
