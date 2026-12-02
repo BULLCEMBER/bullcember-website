@@ -1,24 +1,20 @@
 {
-  "updatedAt": "2026-12-01T11:54:30.160Z",
-  "total": 78,
+  "updatedAt": "2026-12-02T10:40:02.368Z",
+  "total": 79,
   "tiers": {
-    "calf": 57,
-    "bull": 12,
-    "stampede": 9,
+    "calf": 58,
+    "bull": 13,
+    "stampede": 8,
     "alpha": 0
   },
   "holders": [
     [
-      "HH95bire3T14Gv7LYWx55t9MKrACBK1YMAu8CC3rGFAD",
-      41753374779861
-    ],
-    [
-      "ESgTVNPhc9xv6Qu4BoH8jivQh86SEMrX52fMvtz5E84U",
-      38393484072932
-    ],
-    [
       "BkCA8KxkXM5Ziz8Dne2KnQgkQnjLqaqthMYmXSHdmHcM",
       35709120647832
+    ],
+    [
+      "imsDSUMwJF9qrBfkZ6L7CB5oKrbuhbyT3zr1xs7ftX1",
+      31129230389939
     ],
     [
       "GGAc5GsqYbdBGkEQyxfWQLRmYgkG2qUH2WgTRNrgiTHm",
@@ -29,20 +25,20 @@
       16394127732048
     ],
     [
-      "3j9UySA8Ggct7SGMwextzcgrhjqjUVdTA1u8FDyRtv7N",
-      15083769142861
+      "CXrFVS1JYRjEUP1ga4PftyKiQrD55TgnMnL2ZBhDBRCT",
+      15661197922468
     ],
     [
       "Gnost6hpwZgARUoMhQBFaDW1BTHAi1rzXBK3F8yiC6NX",
       13593058434225
     ],
     [
-      "GTfJj1sHhw5fWvMxFxcdUBrF9KizQrwHCjW7yaNeT5Vm",
-      11189007370967
+      "GrNCtfzEWUFSMPJ7CaE5ktKDusoW5papiW4e3oj3nta6",
+      12896570436006
     ],
     [
-      "imsDSUMwJF9qrBfkZ6L7CB5oKrbuhbyT3zr1xs7ftX1",
-      10083554050077
+      "GTfJj1sHhw5fWvMxFxcdUBrF9KizQrwHCjW7yaNeT5Vm",
+      11189007370967
     ],
     [
       "588xE2Gx8hcojVVTCumf78w8Piqv3Akq965udrrdD9yX",
@@ -57,10 +53,6 @@
       7006445924271
     ],
     [
-      "9nMoe69CERwcnFQygZ3iTeFGpCedBnM4tFXigWMyoQJd",
-      6561797608204
-    ],
-    [
       "4TpArgdoxD1RiMQDZYCjez3Kpi1CHaUbVmeYQe656xUD",
       4777147059534
     ],
@@ -69,12 +61,20 @@
       3897904511695
     ],
     [
+      "9nMoe69CERwcnFQygZ3iTeFGpCedBnM4tFXigWMyoQJd",
+      3477752732349
+    ],
+    [
       "93NNxT2VPRnuoMaizSsMQAXA3RgiAeZLxGCjkctSgb4Z",
       3304165975522
     ],
     [
       "Ag4RvVGSPQKd7uA8j4oyyFbc6VucdpCA1a2kUr9MBogZ",
       2355665569989
+    ],
+    [
+      "GPcfAKmVbU15uJk44UD3NZbtpn2UrFsE33cpyK4rcHiR",
+      2099565401692
     ],
     [
       "7HJ4SYZJVHiyp2uwqRVCd6K9jCoiGjEdeQf9KxvXEinB",
@@ -121,6 +121,10 @@
       570848568338
     ],
     [
+      "7bPvjN42pDCbSa7auxqBtXRwuSQGRiM52n3kS7NCbN6a",
+      541385217738
+    ],
+    [
       "326LMNKLbNidoXZzSn3XxTo7eZUvWqjhrL255X7FA41C",
       500000000000
     ],
@@ -145,10 +149,6 @@
       313957030054
     ],
     [
-      "HmdHdoxwz5AUtX6d1tzwWv1d9XezQFDkBZ9t4SoABFjr",
-      302524852259
-    ],
-    [
       "EBD3xmtz72bE6DAMsMrVNX5xLEEtzK5H2oVHt8t1X44",
       248308599499
     ],
@@ -171,6 +171,10 @@
     [
       "2rbMgYvzAb3xDk6vXrzKkY3VwsmyDZsJTkvB3JJYsRzA",
       134012944882
+    ],
+    [
+      "2s53435AHPb9YcoGqjvWyE1yoFTwzNsX5YmchTChbo11",
+      111143001409
     ],
     [
       "8KuF4RsqvXzr5obdoJSmuR5dyehwHuBRiwA63NRam34z",
