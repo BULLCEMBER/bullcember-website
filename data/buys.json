@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:45:11.063Z",
+  "updatedAt": "2026-12-05T13:49:47.965Z",
   "buys": [
     {
       "sig": "6jhQXBXyFJYNHXyFKWscheGkEZw2VoT19Zq3LS9m1Gr59jYJ9jrFGt5GdCnMkBybUx6SaeZfe5VHjE995K3baMp",
@@ -32,9 +32,9 @@
       "ts": 1796227244
     },
     {
-      "sig": "3uyZBUMGT3WMApDCF28Atusy6dJc2xP8H8kpsKh7FdQV24jJ3XVSZZCDn8rt7xfWSTtFmarMXStVViiYZEvTmV1z",
-      "buyer": "6sYPipF2QRJXfzNRykREpi4ehptzfnEAr1xu7MT9SRNs",
-      "tokens": 1128726.778262,
+      "sig": "3MeXFAV9GszFV73vE5P4zjgC4C7ZF4Yf3ZLwQfGNm9AJgAaQeWUKfCu2ifZNbpTtFmdLCzqBVtpHDCmaXp3k6JYm",
+      "buyer": "EAKGU6it33V5pDp483yu9wnLPZECP9CzEbrAnxcnpVt5",
+      "tokens": 13022534.023433,
       "ts": 1796227244
     },
     {
@@ -44,34 +44,10 @@
       "ts": 1796227244
     },
     {
-      "sig": "3MeXFAV9GszFV73vE5P4zjgC4C7ZF4Yf3ZLwQfGNm9AJgAaQeWUKfCu2ifZNbpTtFmdLCzqBVtpHDCmaXp3k6JYm",
-      "buyer": "EAKGU6it33V5pDp483yu9wnLPZECP9CzEbrAnxcnpVt5",
-      "tokens": 13022534.023433,
+      "sig": "3uyZBUMGT3WMApDCF28Atusy6dJc2xP8H8kpsKh7FdQV24jJ3XVSZZCDn8rt7xfWSTtFmarMXStVViiYZEvTmV1z",
+      "buyer": "6sYPipF2QRJXfzNRykREpi4ehptzfnEAr1xu7MT9SRNs",
+      "tokens": 1128726.778262,
       "ts": 1796227244
-    },
-    {
-      "sig": "4fKDH4rgxBgFmUSbBQg3vifFzjCBgp4gHMFdBDREcafvjByytt22EzKrJxVNbWvchCLLeTg1f2JGp9S1Ff7ri4T7",
-      "buyer": "E6d3KBVzQ2AfHetL86vgfaRcTvUj9x8sxJ9Ujrm26eJz",
-      "tokens": 9429733.266153,
-      "ts": 1796227223
-    },
-    {
-      "sig": "2iNs6FFpArqoxLJPxV8tBs42jcYpNzLSczp6ZGzmbyamiKecN2ESmB5PeSQReWaT4GziAjRLz5CF174SGHxMfWDr",
-      "buyer": "5tFZBiSsPeW8XAYiDgwhnWc7NCtSnzgK9bKLp6rKVTsd",
-      "tokens": 45961352.642585,
-      "ts": 1796227223
-    },
-    {
-      "sig": "G5sdqj1v9hrVNKbnydGZUh2c29MwHPSvATNcHVoconUGy87wAB4MNwAHaXQnA6wH38jLRvPYeg14CrbF7ygJfmW",
-      "buyer": "GZshxGyvGZZw1a3WbfARhB27VBbEZcDzJbkBcNngh3mY",
-      "tokens": 37009854.047109,
-      "ts": 1796227223
-    },
-    {
-      "sig": "46oPVxsryYyHhLMwS7eNTqVNPDWh1zmv4KTbxmKyUC5oaAKmL18kENr1rJQu5YoBMEZqoaD5NUrbPzAfrkonnrnV",
-      "buyer": "GEESikmMPfB3RgfmtKZZ9LyRzvaGbCgAFrvts24pnqFk",
-      "tokens": 30159666.262102,
-      "ts": 1796227223
     }
   ]
 }
