@@ -1,17 +1,13 @@
 {
-  "updatedAt": "2026-12-06T02:40:16.583Z",
-  "total": 72,
+  "updatedAt": "2026-12-06T10:56:21.371Z",
+  "total": 73,
   "tiers": {
     "calf": 56,
-    "bull": 9,
-    "stampede": 7,
+    "bull": 11,
+    "stampede": 6,
     "alpha": 0
   },
   "holders": [
-    [
-      "7z1CwpygmWBaKm98fXuU56LEBkFocSMXLcAo5mCAED1m",
-      32647050260482
-    ],
     [
       "GGAc5GsqYbdBGkEQyxfWQLRmYgkG2qUH2WgTRNrgiTHm",
       30847404630542
@@ -45,6 +41,10 @@
       8588622674150
     ],
     [
+      "9nMoe69CERwcnFQygZ3iTeFGpCedBnM4tFXigWMyoQJd",
+      5625504289154
+    ],
+    [
       "4TpArgdoxD1RiMQDZYCjez3Kpi1CHaUbVmeYQe656xUD",
       4777147059534
     ],
@@ -59,6 +59,10 @@
     [
       "Ag4RvVGSPQKd7uA8j4oyyFbc6VucdpCA1a2kUr9MBogZ",
       2355665569989
+    ],
+    [
+      "BXrU6jcjtZnar27jfWCXXhr9EqQGcFvyfnpC9cRjYLmC",
+      1253310202555
     ],
     [
       "7GPhFTQNKNca88QBUkGrAeE1cgz76rAruVHF47dthhkZ",
