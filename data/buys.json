@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-07T09:53:45.413Z",
+  "updatedAt": "2026-12-07T23:43:35.463Z",
   "buys": [
     {
-      "sig": "3ibp7oX9uYSzMpnutRBqZDDW9kRRe8Q4RygPbwG6TS7FzWky5aRt7nRVzawjrz9dx532KaDmUtMSoQikKnfomevK",
-      "buyer": "28bKUE9v7zfPaVpBPtSzrGmgbGU2WYXcUSPUK3Wp5McS",
-      "tokens": 1648308.102679,
-      "ts": 1796567868
+      "sig": "5Hmcm3sWVM3vyN1iQivrJYcPB33GSEu9Xasxe5v2Q7WA4UdoQiwSPzq6gDRvCS2TnPZVg7urtU1gLj32JMLJvNdu",
+      "buyer": "9nMoe69CERwcnFQygZ3iTeFGpCedBnM4tFXigWMyoQJd",
+      "tokens": 3789549.366749,
+      "ts": 1796669615
+    },
+    {
+      "sig": "56yubbLWHFoM2C2CduPvyKmuFervhAapKGMn2C7dh5czrrSXVaicStD7YAK8sfEKXy8UxJmB4Q1qyNXReMqi4aNT",
+      "buyer": "55SnjUS3yPi9G5JUyYfkVXtHimyGeNuBebUwCkiQJd7E",
+      "tokens": 2516600.085303,
+      "ts": 1796667968
     },
     {
       "sig": "yG2HmmhmsxKBpaK2w8RkPDM85hkDJzchzuTgNekTDXbh181WrtCDhs2VFmFrBWhzYCFiNa7L4FfQnhbfuHMnVpp",
       "buyer": "7ScH9nouttSq17ysHj8PBqAqNwEVk5LeX5gs6u844A2F",
       "tokens": 1521948.104862,
+      "ts": 1796567868
+    },
+    {
+      "sig": "3ibp7oX9uYSzMpnutRBqZDDW9kRRe8Q4RygPbwG6TS7FzWky5aRt7nRVzawjrz9dx532KaDmUtMSoQikKnfomevK",
+      "buyer": "28bKUE9v7zfPaVpBPtSzrGmgbGU2WYXcUSPUK3Wp5McS",
+      "tokens": 1648308.102679,
       "ts": 1796567868
     },
     {
@@ -60,18 +72,6 @@
       "buyer": "BXrU6jcjtZnar27jfWCXXhr9EqQGcFvyfnpC9cRjYLmC",
       "tokens": 313196.936996,
       "ts": 1796524861
-    },
-    {
-      "sig": "3R4PmEQdzMx18sKZkqWs9sGYWvBayJBC56mhaYpmmktW8ECZQJqmc6w4oWmaXFk5M7SYopSBrBa5rvssrojS1fDp",
-      "buyer": "BXrU6jcjtZnar27jfWCXXhr9EqQGcFvyfnpC9cRjYLmC",
-      "tokens": 313457.838399,
-      "ts": 1796524856
-    },
-    {
-      "sig": "5GEM36Zf58jemKZeBY8GNyPC9a7kezfrBNY5S3Zp6LJ9gzKMBJSy53NTtG5vY6qdFnw7ehHPgS4QjbkoA9Vkybu9",
-      "buyer": "BXrU6jcjtZnar27jfWCXXhr9EqQGcFvyfnpC9cRjYLmC",
-      "tokens": 313719.065956,
-      "ts": 1796524849
     }
   ]
 }
