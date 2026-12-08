@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:37:51.181Z",
+  "updatedAt": "2026-12-08T20:54:59.954Z",
   "buys": [
     {
       "sig": "5Hmcm3sWVM3vyN1iQivrJYcPB33GSEu9Xasxe5v2Q7WA4UdoQiwSPzq6gDRvCS2TnPZVg7urtU1gLj32JMLJvNdu",
@@ -44,15 +44,15 @@
       "ts": 1796562707
     },
     {
-      "sig": "4vBZRHq8XdphdQjtrVCH17rPaYKro83dSTMNtHuunt3CbLKrMwcYAw41C3kx1opxTvuCzPGQJPTiv4rPy3HqwjhT",
-      "buyer": "9a3cHaaVutxhiZQw7ZMcBw4jicA7XJSxGg66RKL7vBm5",
-      "tokens": 4943002.289092,
-      "ts": 1796562699
-    },
-    {
       "sig": "2tK6uHWFa47uWsJvuR2Qek62nmfNiQwGmDMX17DxTsVMwSWQYxoMoxwoY5yuzUXEuVm5DW5tXE8eQUtSpa1XAQbN",
       "buyer": "CXrFVS1JYRjEUP1ga4PftyKiQrD55TgnMnL2ZBhDBRCT",
       "tokens": 4920367.326944,
+      "ts": 1796562699
+    },
+    {
+      "sig": "4vBZRHq8XdphdQjtrVCH17rPaYKro83dSTMNtHuunt3CbLKrMwcYAw41C3kx1opxTvuCzPGQJPTiv4rPy3HqwjhT",
+      "buyer": "9a3cHaaVutxhiZQw7ZMcBw4jicA7XJSxGg66RKL7vBm5",
+      "tokens": 4943002.289092,
       "ts": 1796562699
     },
     {
