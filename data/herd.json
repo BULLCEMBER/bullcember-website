@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T17:11:00.713Z",
-  "total": 74,
+  "updatedAt": "2026-12-13T00:36:16.181Z",
+  "total": 73,
   "tiers": {
     "calf": 56,
     "bull": 12,
-    "stampede": 6,
+    "stampede": 5,
     "alpha": 0
   },
   "holders": [
@@ -19,10 +19,6 @@
     [
       "3hvSYRdnPNvAPFKKTkBpc2exAgJo72urjJMVxY55FUHv",
       16394127732048
-    ],
-    [
-      "Gnost6hpwZgARUoMhQBFaDW1BTHAi1rzXBK3F8yiC6NX",
-      13593058434225
     ],
     [
       "GrNCtfzEWUFSMPJ7CaE5ktKDusoW5papiW4e3oj3nta6",
