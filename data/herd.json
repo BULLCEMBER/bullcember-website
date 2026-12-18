@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:57:59.817Z",
+  "updatedAt": "2026-12-18T22:09:50.101Z",
   "total": 73,
   "tiers": {
     "calf": 56,
@@ -129,10 +129,6 @@
       248308599499
     ],
     [
-      "CFxEwZ9vmHhk1Zt5R1wsAwC9C7qm1x7AtEwLS9zY3LNz",
-      225000004215
-    ],
-    [
       "DXmUDYe2dByjqEaGtb6ERGkZRu2Yb7rt8zwjb5mgvC4k",
       189473342038
     ],
@@ -155,6 +151,10 @@
     [
       "8KuF4RsqvXzr5obdoJSmuR5dyehwHuBRiwA63NRam34z",
       102746339341
+    ],
+    [
+      "CFxEwZ9vmHhk1Zt5R1wsAwC9C7qm1x7AtEwLS9zY3LNz",
+      100000004215
     ],
     [
       "BEochrdGhm5pcKVF73DURYrGo1DLzxq6bBcUBphQR64d",
