@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T01:01:38.679Z",
-  "total": 64,
+  "updatedAt": "2026-12-26T07:07:46.605Z",
+  "total": 63,
   "tiers": {
     "calf": 50,
-    "bull": 11,
+    "bull": 10,
     "stampede": 3,
     "alpha": 0
   },
@@ -35,10 +35,6 @@
     [
       "2ACcABQG2KN82UmgcAbRDfu63rxGEn8jbLNBrRFPeAwL",
       3897904511695
-    ],
-    [
-      "AfxiTH8A4XaNWs4pnRsh1KybRzUhcyWbnt1fChzuJDhH",
-      3346832549562
     ],
     [
       "93NNxT2VPRnuoMaizSsMQAXA3RgiAeZLxGCjkctSgb4Z",
