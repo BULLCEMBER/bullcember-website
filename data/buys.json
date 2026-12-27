@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:57:20.172Z",
+  "updatedAt": "2026-12-27T15:36:59.470Z",
   "buys": [
     {
       "sig": "34BFfyFWhNGtbNuhSoKY1WGGJGG2VtnRrGGQcVz6fphHgZKvK7X9mKmK199Zi42FYSxUEwUFiA1kRt3ELhvLGP4P",
@@ -48,12 +48,6 @@
       "buyer": "7ScH9nouttSq17ysHj8PBqAqNwEVk5LeX5gs6u844A2F",
       "tokens": 1521948.104862,
       "ts": 1796567868
-    },
-    {
-      "sig": "4iJi55YkZzhHsBdjZpSFc9Em4L3y6ZWgJcAXY5bhz77pmzhG7QaRJERChsLe3H6NsW2tM49YPbkiNBG9EQAVjcXd",
-      "buyer": "28bKUE9v7zfPaVpBPtSzrGmgbGU2WYXcUSPUK3Wp5McS",
-      "tokens": 509701.878468,
-      "ts": 1796567859
     }
   ]
 }
