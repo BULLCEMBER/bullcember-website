@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-28T03:23:25.190Z",
-  "price": 0.000001554,
+  "updatedAt": "2026-12-28T12:16:21.419Z",
+  "price": 0,
   "supply": 930208279.332727,
   "burnedSince": 1782070621,
   "burned": {
     "amount": 69495886,
     "pct": 6.95,
-    "usd": 108,
+    "usd": 0,
     "count": 38
   },
   "buyback": {
     "bull": 69517162,
     "sol": 24.6163,
-    "usd": 108.03,
+    "usd": 0,
     "count": 74
   },
   "feed": [
